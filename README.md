@@ -30,14 +30,13 @@ npm run preview
 
 ## انتشار در GitHub Pages
 
-برای ساخت پروژه‌ای با نام مخزن پیش‌فرض `kharid-asan`:
+مسیر پایهٔ سایت در `vite.config.js` روی `/Kharid-Asan-/` تنظیم شده است تا با مخزن `hamedaslami/Kharid-Asan-` در GitHub Pages هماهنگ باشد. برای ساخت نسخهٔ انتشار:
 
 ```bash
-$env:GITHUB_PAGES="true"
 npm run build
 ```
 
-خروجی در `dist/` ساخته می‌شود. در تنظیمات مخزن، GitHub Pages را روی پوشهٔ `dist` از شاخهٔ مورد استفاده تنظیم کن یا از GitHub Actions برای ساخت و انتشار Vite استفاده کن. مقدار `base` در `vite.config.js` برای مخزن `kharid-asan` تنظیم شده است. اگر نام مخزن فرق دارد، مسیر `/kharid-asan/` را در همان فایل به نام مخزن خود تغییر بده. مسیرها با `HashRouter` کار می‌کنند تا بازکردن مستقیم صفحه‌ها در GitHub Pages نیاز به تنظیم redirect نداشته باشد.
+خروجی در `dist/` ساخته می‌شود. گردش‌کار `.github/workflows/deploy.yml` هنگام هر push به شاخهٔ `main` پروژه را می‌سازد و پوشهٔ `dist` را منتشر می‌کند. در مخزن GitHub، از مسیر **Settings → Pages → Build and deployment**، گزینهٔ **GitHub Actions** را به‌عنوان منبع انتشار انتخاب کن. مسیرها با `HashRouter` کار می‌کنند تا بازکردن مستقیم صفحه‌ها در GitHub Pages نیاز به تنظیم redirect نداشته باشد.
 
 ## تصویرها و قلم
 
